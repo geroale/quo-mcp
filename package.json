@@ -1,0 +1,27 @@
+{
+  "name": "@geroale/quo-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Quo/OpenPhone — read/send SMS, 2FA codes, conversations",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": "dist/index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/geroale/quo-mcp.git"
+  },
+  "scripts": {
+    "start": "npm run build && node dist/index.js",
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "files": ["dist"],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.24.3",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}
